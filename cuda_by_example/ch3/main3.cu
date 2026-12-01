@@ -27,7 +27,7 @@ int main() {
             printf("maxGridSize[1]: %d\n", prop.maxGridSize[1]);
             printf("maxGridSize[2]: %d\n", prop.maxGridSize[2]);
             printf("warpSize: %d\n", prop.warpSize);
-            printf("deviceOverlap: %d\n", prop.deviceOverlap);
+            //printf("deviceOverlap: %d\n", prop.deviceOverlap);
         } else {
             printf("cudaGetDeviceProp error: %s\n", cudaGetErrorString(err));
         }
